@@ -24,24 +24,24 @@
 **What I did**: Request-path cost in the gateway core: four hot-path helpers stopped allocating per request, the plugin timing key is built once in `after`, retries reuse an immutable backoff template, and `NettyHttpClientPlugin` copies upstream response headers natively instead of rebuilding them. Alongside, AI governance gained a schema-validated structured-output path with bounded repair and a normalized request view.
 
 <details>
-<summary>77 PRs&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/check-dark.svg"><img src="./assets/ui/check.svg" width="16" height="16" align="absmiddle" alt="merged"></picture> 52 merged&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/circle-dark.svg"><img src="./assets/ui/circle.svg" width="16" height="16" align="absmiddle" alt="open"></picture> 21 open &nbsp;&nbsp;(&nbsp;click to expand<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/chevron-down-dark.svg"><img src="./assets/ui/chevron-down.svg" width="16" height="16" align="absmiddle" alt="expand"></picture>)</summary>
+<summary>77 PRs&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/check-dark.svg"><img src="./assets/ui/check.svg" width="16" height="16" align="absmiddle" alt="merged"></picture> 58 merged&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/circle-dark.svg"><img src="./assets/ui/circle.svg" width="16" height="16" align="absmiddle" alt="open"></picture> 15 open &nbsp;&nbsp;(&nbsp;click to expand<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/chevron-down-dark.svg"><img src="./assets/ui/chevron-down.svg" width="16" height="16" align="absmiddle" alt="expand"></picture>)</summary>
 
 <a href="https://github.com/apache/shenyu/pull/8713">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/apache--shenyu-8713-dark.svg">
-  <img src="./assets/apache--shenyu-8713-light.svg" width="100%" align="top" alt="#8713 [Task #8178] Scoped machine authorization for registration and configuration-sync endpoints [ PR ] OPEN">
+  <img src="./assets/apache--shenyu-8713-light.svg" width="100%" align="top" alt="#8713 [Task #8178] Scoped machine authorization for registration and configuration-sync endpoints [ PR ] 2026-12-02">
 </picture>
 </a>
 <a href="https://github.com/apache/shenyu/pull/8626">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/apache--shenyu-8626-dark.svg">
-  <img src="./assets/apache--shenyu-8626-light.svg" width="100%" align="top" alt="#8626 build(release): dry-run coordinate ownership handoff check for #8421 [ TOOL ] OPEN">
+  <img src="./assets/apache--shenyu-8626-light.svg" width="100%" align="top" alt="#8626 build(release): dry-run coordinate ownership handoff check for #8421 [ TOOL ] 2026-12-02">
 </picture>
 </a>
 <a href="https://github.com/apache/shenyu/pull/8624">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/apache--shenyu-8624-dark.svg">
-  <img src="./assets/apache--shenyu-8624-light.svg" width="100%" align="top" alt="#8624 docs(register): add client-migration disposition manifest for #8423 [ DOCS ] OPEN">
+  <img src="./assets/apache--shenyu-8624-light.svg" width="100%" align="top" alt="#8624 docs(register): add client-migration disposition manifest for #8423 [ DOCS ] 2026-12-02">
 </picture>
 </a>
 <a href="https://github.com/apache/shenyu/pull/8546">
@@ -59,7 +59,7 @@
 <a href="https://github.com/apache/shenyu/pull/8539">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/apache--shenyu-8539-dark.svg">
-  <img src="./assets/apache--shenyu-8539-light.svg" width="100%" align="top" alt="#8539 [ISSUE #8386] Report unavailable AI token usage outcomes instead of silently omitting accounting [ PR ] OPEN">
+  <img src="./assets/apache--shenyu-8539-light.svg" width="100%" align="top" alt="#8539 [ISSUE #8386] Report unavailable AI token usage outcomes instead of silently omitting accounting [ PR ] 2026-12-02">
 </picture>
 </a>
 <a href="https://github.com/apache/shenyu/pull/8513">
@@ -101,7 +101,7 @@
 <a href="https://github.com/apache/shenyu/pull/8476">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/apache--shenyu-8476-dark.svg">
-  <img src="./assets/apache--shenyu-8476-light.svg" width="100%" align="top" alt="#8476 [ISSUE #8441] Isolate smooth weighted round-robin state per upstream set [ PR ] OPEN">
+  <img src="./assets/apache--shenyu-8476-light.svg" width="100%" align="top" alt="#8476 [ISSUE #8441] Isolate smooth weighted round-robin state per upstream set [ PR ] 2026-12-02">
 </picture>
 </a>
 <a href="https://github.com/apache/shenyu/pull/8456">
@@ -215,7 +215,7 @@
 <a href="https://github.com/apache/shenyu/pull/8232">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/apache--shenyu-8232-dark.svg">
-  <img src="./assets/apache--shenyu-8232-light.svg" width="100%" align="top" alt="#8232 fix(bootstrap): gate local management controllers with the local feature state (#8221) [ FIX ] OPEN">
+  <img src="./assets/apache--shenyu-8232-light.svg" width="100%" align="top" alt="#8232 fix(bootstrap): gate local management controllers with the local feature state (#8221) [ FIX ] 2026-12-02">
 </picture>
 </a>
 <a href="https://github.com/apache/shenyu/pull/8226">
@@ -667,7 +667,7 @@
 
 <br>
 
-<h4 align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/folder-dark.svg"><img src="./assets/ui/folder.svg" width="22" height="22" align="absmiddle" alt="repository"></picture> <a href="https://github.com/agentscope-ai/agentscope"><b>agentscope-ai/agentscope</b></a> &nbsp;&nbsp;&nbsp;&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/star-dark.svg"><img src="./assets/ui/star.svg" width="22" height="22" align="absmiddle" alt="stars"></picture> <b>37k</b></h4>
+<h4 align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/folder-dark.svg"><img src="./assets/ui/folder.svg" width="22" height="22" align="absmiddle" alt="repository"></picture> <a href="https://github.com/agentscope-ai/agentscope"><b>agentscope-ai/agentscope</b></a> &nbsp;&nbsp;&nbsp;&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/star-dark.svg"><img src="./assets/ui/star.svg" width="22" height="22" align="absmiddle" alt="stars"></picture> <b>37.1k</b></h4>
 
 > Build and run agents you can see, understand and trust - a Python framework for multi-agent applications.
 
