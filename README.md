@@ -502,12 +502,12 @@
 **What I did**: Runtime lifecycle and publish-time validation: task registration is now mutually exclusive with shutdown and scheduled start/stop are atomic state transitions, workflow publishing rejects subflow reference cycles and mismatched IO schemas before a run can start, and persisted run-state gauges are freshness-gated. Model calls are bounded by a deadline-aware retry policy and a context-window budget.
 
 <details>
-<summary>26 PRs&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/check-dark.svg"><img src="./assets/ui/check.svg" width="16" height="16" align="absmiddle" alt="merged"></picture> 23 merged&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/circle-dark.svg"><img src="./assets/ui/circle.svg" width="16" height="16" align="absmiddle" alt="open"></picture> 2 open &nbsp;&nbsp;(&nbsp;click to expand<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/chevron-down-dark.svg"><img src="./assets/ui/chevron-down.svg" width="16" height="16" align="absmiddle" alt="expand"></picture>)</summary>
+<summary>26 PRs&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/check-dark.svg"><img src="./assets/ui/check.svg" width="16" height="16" align="absmiddle" alt="merged"></picture> 25 merged &nbsp;&nbsp;(&nbsp;click to expand<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/chevron-down-dark.svg"><img src="./assets/ui/chevron-down.svg" width="16" height="16" align="absmiddle" alt="expand"></picture>)</summary>
 
 <a href="https://github.com/agentic-ai-java/argi/pull/393">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/agentic-ai-java--argi-393-dark.svg">
-  <img src="./assets/agentic-ai-java--argi-393-light.svg" width="100%" align="top" alt="#393 feat(tools): rebuild the cross-repo compatibility gate with explicit candidate binding (issue #229) [ FEAT ] OPEN">
+  <img src="./assets/agentic-ai-java--argi-393-light.svg" width="100%" align="top" alt="#393 feat(tools): rebuild the cross-repo compatibility gate with explicit candidate binding (issue #229) [ FEAT ] 2026-12-06">
 </picture>
 </a>
 <a href="https://github.com/agentic-ai-java/argi/pull/389">
@@ -525,7 +525,7 @@
 <a href="https://github.com/agentic-ai-java/argi/pull/380">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/agentic-ai-java--argi-380-dark.svg">
-  <img src="./assets/agentic-ai-java--argi-380-light.svg" width="100%" align="top" alt="#380 fix(agent): give task trace correlations a complete lifecycle (issue #228) [ FIX ] OPEN">
+  <img src="./assets/agentic-ai-java--argi-380-light.svg" width="100%" align="top" alt="#380 fix(agent): give task trace correlations a complete lifecycle (issue #228) [ FIX ] 2026-12-06">
 </picture>
 </a>
 <a href="https://github.com/agentic-ai-java/argi/pull/370">
@@ -667,7 +667,7 @@
 
 <br>
 
-<h4 align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/folder-dark.svg"><img src="./assets/ui/folder.svg" width="22" height="22" align="absmiddle" alt="repository"></picture> <a href="https://github.com/agentscope-ai/agentscope"><b>agentscope-ai/agentscope</b></a> &nbsp;&nbsp;&nbsp;&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/star-dark.svg"><img src="./assets/ui/star.svg" width="22" height="22" align="absmiddle" alt="stars"></picture> <b>37.2k</b></h4>
+<h4 align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/folder-dark.svg"><img src="./assets/ui/folder.svg" width="22" height="22" align="absmiddle" alt="repository"></picture> <a href="https://github.com/agentscope-ai/agentscope"><b>agentscope-ai/agentscope</b></a> &nbsp;&nbsp;&nbsp;&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/star-dark.svg"><img src="./assets/ui/star.svg" width="22" height="22" align="absmiddle" alt="stars"></picture> <b>37.3k</b></h4>
 
 > Build and run agents you can see, understand and trust - a Python framework for multi-agent applications.
 
