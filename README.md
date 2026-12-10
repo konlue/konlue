@@ -674,7 +674,7 @@
 **What I did**: Background tool execution in the Python framework: offloaded tool placeholders carry structured metadata so a running job is distinguishable from a finished one, tools can opt out of offloading or override its timeout, and the realtime downlink pump restarts itself after a crash instead of going silent. Next: keeping the local workdir strictly inside the workspace base directory.
 
 <details>
-<summary>15 PRs&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/check-dark.svg"><img src="./assets/ui/check.svg" width="16" height="16" align="absmiddle" alt="merged"></picture> 7 merged&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/circle-dark.svg"><img src="./assets/ui/circle.svg" width="16" height="16" align="absmiddle" alt="open"></picture> 6 open &nbsp;&nbsp;(&nbsp;click to expand<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/chevron-down-dark.svg"><img src="./assets/ui/chevron-down.svg" width="16" height="16" align="absmiddle" alt="expand"></picture>)</summary>
+<summary>15 PRs&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/check-dark.svg"><img src="./assets/ui/check.svg" width="16" height="16" align="absmiddle" alt="merged"></picture> 8 merged&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/circle-dark.svg"><img src="./assets/ui/circle.svg" width="16" height="16" align="absmiddle" alt="open"></picture> 5 open &nbsp;&nbsp;(&nbsp;click to expand<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/chevron-down-dark.svg"><img src="./assets/ui/chevron-down.svg" width="16" height="16" align="absmiddle" alt="expand"></picture>)</summary>
 
 <a href="https://github.com/agentscope-ai/agentscope/pull/4024">
 <picture>
@@ -715,7 +715,7 @@
 <a href="https://github.com/agentscope-ai/agentscope/pull/3668">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/agentscope-ai--agentscope-3668-dark.svg">
-  <img src="./assets/agentscope-ai--agentscope-3668-light.svg" width="100%" align="top" alt="#3668 fix(tool): keep an attached cp/mv target directory visible to Bash path checks [ FIX ] OPEN">
+  <img src="./assets/agentscope-ai--agentscope-3668-light.svg" width="100%" align="top" alt="#3668 fix(tool): keep an attached cp/mv target directory visible to Bash path checks [ FIX ] 2026-12-10">
 </picture>
 </a>
 <a href="https://github.com/agentscope-ai/agentscope/pull/3621">
