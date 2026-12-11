@@ -21,7 +21,7 @@
 
 > Java-native API gateway for service proxy, protocol conversion and API governance.
 
-**What I did**: Request-path cost in the gateway core: four hot-path helpers stopped allocating per request, the plugin timing key is built once in `after`, retries reuse an immutable backoff template, and `NettyHttpClientPlugin` copies upstream response headers natively instead of rebuilding them. Alongside, AI governance gained a schema-validated structured-output path with bounded repair and a normalized request view.
+**What I did**: The admin boundary where clients register and fetch config: registration, heartbeat and config-sync now carry scoped machine authorization - service identity, a capability permission and namespace membership, fail-closed behind an opt-in flag - and the WebSocket handshake takes a dashboard token instead of the one global sync secret. Release work landed as checked manifests: coordinate ownership with a dry-run CI gate, and client-migration disposition.
 
 <details>
 <summary>77 PRs&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/check-dark.svg"><img src="./assets/ui/check.svg" width="16" height="16" align="absmiddle" alt="merged"></picture> 58 merged&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/circle-dark.svg"><img src="./assets/ui/circle.svg" width="16" height="16" align="absmiddle" alt="open"></picture> 15 open &nbsp;&nbsp;(&nbsp;click to expand<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/chevron-down-dark.svg"><img src="./assets/ui/chevron-down.svg" width="16" height="16" align="absmiddle" alt="expand"></picture>)</summary>
@@ -499,7 +499,7 @@
 
 > Agent Runtime and Graph Intelligence: a Java agent framework built on Spring AI, with a graph runtime, multi-agent workflows and visual administration.
 
-**What I did**: Runtime lifecycle and publish-time validation: task registration is now mutually exclusive with shutdown and scheduled start/stop are atomic state transitions, workflow publishing rejects subflow reference cycles and mismatched IO schemas before a run can start, and persisted run-state gauges are freshness-gated. Model calls are bounded by a deadline-aware retry policy and a context-window budget.
+**What I did**: Observability and streaming contracts in the runtime: workflow steps and parallel branches emit paired lifecycle events through a micrometer bridge, task-trace correlations gained a real lifecycle - rollback on rejection, retention from completion, release on removal - and A2A streaming became demand-driven, so a stalled consumer fails explicitly instead of buffering without bound. The cross-repo gate was rebuilt to bind the candidate version.
 
 <details>
 <summary>26 PRs&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/check-dark.svg"><img src="./assets/ui/check.svg" width="16" height="16" align="absmiddle" alt="merged"></picture> 25 merged &nbsp;&nbsp;(&nbsp;click to expand<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/chevron-down-dark.svg"><img src="./assets/ui/chevron-down.svg" width="16" height="16" align="absmiddle" alt="expand"></picture>)</summary>
