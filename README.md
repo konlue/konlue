@@ -24,7 +24,7 @@
 **What I did**: The admin boundary where clients register and fetch config: registration, heartbeat and config-sync now carry scoped machine authorization - service identity, a capability permission and namespace membership, fail-closed behind an opt-in flag - and the WebSocket handshake takes a dashboard token instead of the one global sync secret. Release work landed as checked manifests: coordinate ownership with a dry-run CI gate, and client-migration disposition.
 
 <details>
-<summary>77 PRs&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/check-dark.svg"><img src="./assets/ui/check.svg" width="16" height="16" align="absmiddle" alt="merged"></picture> 58 merged&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/circle-dark.svg"><img src="./assets/ui/circle.svg" width="16" height="16" align="absmiddle" alt="open"></picture> 15 open &nbsp;&nbsp;(&nbsp;click to expand<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/chevron-down-dark.svg"><img src="./assets/ui/chevron-down.svg" width="16" height="16" align="absmiddle" alt="expand"></picture>)</summary>
+<summary>77 PRs&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/check-dark.svg"><img src="./assets/ui/check.svg" width="16" height="16" align="absmiddle" alt="merged"></picture> 59 merged&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/circle-dark.svg"><img src="./assets/ui/circle.svg" width="16" height="16" align="absmiddle" alt="open"></picture> 14 open &nbsp;&nbsp;(&nbsp;click to expand<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/chevron-down-dark.svg"><img src="./assets/ui/chevron-down.svg" width="16" height="16" align="absmiddle" alt="expand"></picture>)</summary>
 
 <a href="https://github.com/apache/shenyu/pull/8713">
 <picture>
@@ -125,7 +125,7 @@
 <a href="https://github.com/apache/shenyu/pull/8412">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/apache--shenyu-8412-dark.svg">
-  <img src="./assets/apache--shenyu-8412-light.svg" width="100%" align="top" alt="#8412 [ISSUE #8256] Add opt-in evaluation sample export and feedback correlation [ PR ] OPEN">
+  <img src="./assets/apache--shenyu-8412-light.svg" width="100%" align="top" alt="#8412 [ISSUE #8256] Add opt-in evaluation sample export and feedback correlation [ PR ] 2026-12-19">
 </picture>
 </a>
 <a href="https://github.com/apache/shenyu/pull/8407">
