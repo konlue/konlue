@@ -24,7 +24,7 @@
 **What I did**: The admin boundary where clients register and fetch config: registration, heartbeat and config-sync now carry scoped machine authorization - service identity, a capability permission and namespace membership, fail-closed behind an opt-in flag - and the WebSocket handshake takes a dashboard token instead of the one global sync secret. Release work landed as checked manifests: coordinate ownership with a dry-run CI gate, and client-migration disposition.
 
 <details>
-<summary>77 PRs&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/check-dark.svg"><img src="./assets/ui/check.svg" width="16" height="16" align="absmiddle" alt="merged"></picture> 59 merged&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/circle-dark.svg"><img src="./assets/ui/circle.svg" width="16" height="16" align="absmiddle" alt="open"></picture> 14 open &nbsp;&nbsp;(&nbsp;click to expand<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/chevron-down-dark.svg"><img src="./assets/ui/chevron-down.svg" width="16" height="16" align="absmiddle" alt="expand"></picture>)</summary>
+<summary>77 PRs&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/check-dark.svg"><img src="./assets/ui/check.svg" width="16" height="16" align="absmiddle" alt="merged"></picture> 61 merged&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/circle-dark.svg"><img src="./assets/ui/circle.svg" width="16" height="16" align="absmiddle" alt="open"></picture> 12 open &nbsp;&nbsp;(&nbsp;click to expand<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/chevron-down-dark.svg"><img src="./assets/ui/chevron-down.svg" width="16" height="16" align="absmiddle" alt="expand"></picture>)</summary>
 
 <a href="https://github.com/apache/shenyu/pull/8713">
 <picture>
@@ -107,7 +107,7 @@
 <a href="https://github.com/apache/shenyu/pull/8456">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/apache--shenyu-8456-dark.svg">
-  <img src="./assets/apache--shenyu-8456-light.svg" width="100%" align="top" alt="#8456 [ISSUE #8442] Honour requestCount in the sliding window rate limiter script [ PR ] OPEN">
+  <img src="./assets/apache--shenyu-8456-light.svg" width="100%" align="top" alt="#8456 [ISSUE #8442] Honour requestCount in the sliding window rate limiter script [ PR ] 2026-12-20">
 </picture>
 </a>
 <a href="https://github.com/apache/shenyu/pull/8453">
@@ -161,7 +161,7 @@
 <a href="https://github.com/apache/shenyu/pull/8341">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/apache--shenyu-8341-dark.svg">
-  <img src="./assets/apache--shenyu-8341-light.svg" width="100%" align="top" alt="#8341 [ISSUE #8321] Fail fast when shenyu.httpclient.strategy holds an unsupported value [ PR ] OPEN">
+  <img src="./assets/apache--shenyu-8341-light.svg" width="100%" align="top" alt="#8341 [ISSUE #8321] Fail fast when shenyu.httpclient.strategy holds an unsupported value [ PR ] 2026-12-19">
 </picture>
 </a>
 <a href="https://github.com/apache/shenyu/pull/8305">
@@ -667,7 +667,7 @@
 
 <br>
 
-<h4 align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/folder-dark.svg"><img src="./assets/ui/folder.svg" width="22" height="22" align="absmiddle" alt="repository"></picture> <a href="https://github.com/agentscope-ai/agentscope"><b>agentscope-ai/agentscope</b></a> &nbsp;&nbsp;&nbsp;&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/star-dark.svg"><img src="./assets/ui/star.svg" width="22" height="22" align="absmiddle" alt="stars"></picture> <b>37.7k</b></h4>
+<h4 align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/folder-dark.svg"><img src="./assets/ui/folder.svg" width="22" height="22" align="absmiddle" alt="repository"></picture> <a href="https://github.com/agentscope-ai/agentscope"><b>agentscope-ai/agentscope</b></a> &nbsp;&nbsp;&nbsp;&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/star-dark.svg"><img src="./assets/ui/star.svg" width="22" height="22" align="absmiddle" alt="stars"></picture> <b>37.8k</b></h4>
 
 > Build and run agents you can see, understand and trust - a Python framework for multi-agent applications.
 
