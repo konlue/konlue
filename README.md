@@ -24,7 +24,7 @@
 **What I did**: Leakage and correctness around AI traffic: configuration-sync logs now carry an allowlist of metadata instead of credentials (dropping the eager DTO serialization behind them), the sliding-window rate limiter honours a rule's `requestCount` as weight, and an opt-in evaluation exporter emits metadata-only samples off the request path, with feedback joined through gateway-minted opaque references.
 
 <details>
-<summary>77 PRs&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/check-dark.svg"><img src="./assets/ui/check.svg" width="16" height="16" align="absmiddle" alt="merged"></picture> 62 merged&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/circle-dark.svg"><img src="./assets/ui/circle.svg" width="16" height="16" align="absmiddle" alt="open"></picture> 11 open &nbsp;&nbsp;(&nbsp;click to expand<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/chevron-down-dark.svg"><img src="./assets/ui/chevron-down.svg" width="16" height="16" align="absmiddle" alt="expand"></picture>)</summary>
+<summary>77 PRs&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/check-dark.svg"><img src="./assets/ui/check.svg" width="16" height="16" align="absmiddle" alt="merged"></picture> 63 merged&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/circle-dark.svg"><img src="./assets/ui/circle.svg" width="16" height="16" align="absmiddle" alt="open"></picture> 10 open &nbsp;&nbsp;(&nbsp;click to expand<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/chevron-down-dark.svg"><img src="./assets/ui/chevron-down.svg" width="16" height="16" align="absmiddle" alt="expand"></picture>)</summary>
 
 <a href="https://github.com/apache/shenyu/pull/8713">
 <picture>
@@ -197,7 +197,7 @@
 <a href="https://github.com/apache/shenyu/pull/8253">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/apache--shenyu-8253-dark.svg">
-  <img src="./assets/apache--shenyu-8253-light.svg" width="100%" align="top" alt="#8253 fix(divide,httpclient): attribute each HTTP attempt&#x27;s outcome to its own circuit breaker (#8156) [ FIX ] OPEN">
+  <img src="./assets/apache--shenyu-8253-light.svg" width="100%" align="top" alt="#8253 fix(divide,httpclient): attribute each HTTP attempt&#x27;s outcome to its own circuit breaker (#8156) [ FIX ] 2026-12-27">
 </picture>
 </a>
 <a href="https://github.com/apache/shenyu/pull/8251">
